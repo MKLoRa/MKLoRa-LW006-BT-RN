@@ -13,7 +13,6 @@ export type RootStackParamList = {
   OnOffSettings: undefined;
   BleSettings: undefined;
   DeviceInfo: undefined;
-  BatteryConsumption: undefined;
   Update: undefined;
   Selftest: undefined;
   Debugger: {macAddress?: string} | undefined;
@@ -42,8 +41,6 @@ export type RootStackParamList = {
   LocalDataSync: undefined;
   ManDown: undefined;
   AlarmFunction: undefined;
-  Battery: undefined;
-  System: undefined;
 };
 
 export type MainTabParamList = {

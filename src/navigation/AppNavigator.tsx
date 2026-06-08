@@ -24,7 +24,6 @@ import BleFixScreen from '../screens/BleFixScreen';
 import OnOffSettingsScreen from '../screens/OnOffSettingsScreen';
 import BleSettingsScreen from '../screens/BleSettingsScreen';
 import DeviceInfoScreen from '../screens/DeviceInfoScreen';
-import BatteryConsumptionScreen from '../screens/BatteryConsumptionScreen';
 import UpdateScreen from '../screens/UpdateScreen';
 import SelftestScreen from '../screens/SelftestScreen';
 import DebuggerScreen from '../screens/DebuggerScreen';
@@ -53,8 +52,6 @@ import IndicatorSettingsScreen from '../screens/IndicatorSettingsScreen';
 import LocalDataSyncScreen from '../screens/LocalDataSyncScreen';
 import ManDownScreen from '../screens/ManDownScreen';
 import AlarmFunctionScreen from '../screens/AlarmFunctionScreen';
-import BatteryScreen from '../screens/BatteryScreen';
-import SystemScreen from '../screens/SystemScreen';
 import {useTabBarDisconnectAlerts} from '../hooks/useTabBarDisconnectAlerts';
 import {navigationRef} from './navigationRef';
 
@@ -241,11 +238,6 @@ export default function AppNavigator() {
           options={{headerShown: false}}
         />
         <Stack.Screen
-          name="BatteryConsumption"
-          component={BatteryConsumptionScreen}
-          options={{headerShown: false}}
-        />
-        <Stack.Screen
           name="Update"
           component={UpdateScreen}
           options={{headerShown: false}}
@@ -380,8 +372,6 @@ export default function AppNavigator() {
           component={AlarmFunctionScreen}
           options={{headerShown: false}}
         />
-        <Stack.Screen name="Battery" component={BatteryScreen} />
-        <Stack.Screen name="System" component={SystemScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );
